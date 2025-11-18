@@ -1,0 +1,68 @@
+@layer base, utils, components;
+
+@import '@webtui/css/base.css';
+
+/* Utils */
+@import '@webtui/css/utils/box.css';
+
+/* Components */
+@import '@webtui/css/components/typography.css';
+@import '@webtui/css/components/button.css';
+@import '@webtui/css/components/separator.css';
+@import '@webtui/css/components/badge.css';
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  html,
+  body {
+    min-height: 100vh;
+  }
+
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 1.5rem;
+    background:
+      radial-gradient(circle at 15% 15%, var(--background1), transparent 30%),
+      radial-gradient(circle at 85% 10%, var(--background2), transparent 24%),
+      var(--background0);
+  }
+}
+
+@layer components {
+  .page {
+    width: min(900px, 100%);
+  }
+
+  .panel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25lh;
+    background-color: color-mix(in srgb, var(--background0) 92%, transparent);
+  }
+
+  .heading {
+    display: flex;
+    align-items: center;
+    gap: 1ch;
+  }
+
+  .summary {
+    color: var(--foreground1);
+    max-width: 70ch;
+  }
+
+  .links {
+    display: flex;
+    gap: 1ch;
+    flex-wrap: wrap;
+  }
+
+  .pill {
+    align-self: flex-start;
+  }
+}

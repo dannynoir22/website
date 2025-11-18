@@ -1,0 +1,54 @@
+---
+import '../styles/global.css';
+
+const links = [
+  { label: 'GitHub', href: 'https://github.com/dannynoir22' },
+  { label: 'X (Twitter)', href: 'https://x.com/dannynoir22' },
+];
+---
+
+<html lang="en" data-webtui-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Danny Noir — Crypto & Full-Stack Engineer</title>
+  </head>
+  <body>
+    <main class="page">
+      <section box-="double round" class="panel">
+        <div class="heading">
+          <span is-="badge" cap-="round" variant-="foreground0" class="pill">Danny Noir</span>
+          <div>
+            <h1>Crypto & full-stack engineer</h1>
+            <p class="summary">
+              Building across React, TypeScript, Solidity/EVM, and Rust — from product UI to smart
+              contracts to backend services.
+            </p>
+          </div>
+        </div>
+
+        <div is-="separator" direction-="x" cap-="edge"></div>
+
+        <p class="summary">
+          I design and ship end-to-end products, combine on-chain logic with modern frontends, and
+          write secure Rust and Solidity for crypto-native systems.
+        </p>
+
+        <div class="links">
+          {links.map((link) => (
+            <a
+              is-="button"
+              box-="square"
+              variant-="foreground0"
+              href={link.href}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
